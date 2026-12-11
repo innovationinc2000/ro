@@ -31143,3 +31143,125 @@ Benefit from our comprehensive benefits platform.
 Join Us:
 At SGS, we are dedicated to fostering an open, friendly, and supportive culture that thrives on teamwork. We value diversity and provide endless opportunities to learn, grow your expertise, and fulfill your potential.
 Please share your CV in English. The role is fully remote. People from other countries can apply as well.",employer_application_page,,"Role purpose: Lead and scale SGS FoodNexus’s global Sales organization to deliver predictable, profitable new-client and recurring-revenue growth. Build a high-performing team and mobilize SGS Business Assurance (BA)…"
+887bd82c061702fa,posted,2026-12-11T11:38:48.134199,13335,https://romania.mimusjobs.com/job/lead-embedded-software-engineer-48d0e8a8edd0b6fa/,Lead Embedded Software Engineer,Full Time,"+8 years of experience in embedded software engineering, with a strong focus on heterogeneous computing platforms;
+Strong proficiency in C++ and embedded systems programming, with experience in real‑time or safety‑critical environments;
+Expertise in OpenVX, OpenCL, and/or GPU compute frameworks (e.g., Vulkan), especially for computer vision and/or AI pipelines;
+Good understanding of AI chiplets, heterogeneous acceleration, and high‑speed interconnects (e.g., UCIe) and host‑side drivers;
+Knowledge of OpenVX glue‑code generators / AI glue frameworks and experience in extending such code generators is a strong plus;
+Understanding of safety- and security‑critical requirements (e.g., ISO 26262, AUTOSAR, or industrial safety standards) and how to monitor AI workloads in such environments;
+Good written and verbal communication skills, with the ability to document architecture, APIs, and integration guidelines;
+Nice to have:
+Experience with neural network model deployment on embedded targets, ideally with multiple SOCs and multiple accelerators / compute platforms.",Mid-Senior Level,"Cluj-Napoca, CJ, Romania",Information Technology,2026-12-11,,"We are looking for a
+Lead Embedded Software Engineer
+to contribute to AI‑enabled embedded systems around a multi‑vendor AI chiplet platform. In this role, you will bridge hardware, low‑level AI accelerators, and complex software stacks to enable sustainable, safety‑ and security‑aware AI pipelines in embedded automotive or industrial environments.
+Key responsibilities:
+Integrate selected AI accelerator toolchains into the internal tool environment, enabling end‑to‑end model development, optimization, and deployment;
+Extend and evolve AI Glue (OpenVX glue‑code generator) to automate mapping of AI graphs and kernels to heterogeneous chiplets and backends;
+Integrate and visualize AI pipeline behavior and performance via PRISM‑based or similar visualization tools;
+Develop and optimize OpenVX accelerator backends and kernels for the Bosch chiplet project, including computer vision pipelines and different AI workloads;
+Implement and tune OpenCL and Vulkan kernels for sensor and image processing pipelines (image acquisition and pre-processing) on GPU and hardware accelerators;
+Collaborate with hardware teams to define and refine chiplet‑specific APIs, memory models, and communication protocols (e.g., UCIe, host‑side drivers);
+Ensure sensor‑to‑AI data flows are optimized for bandwidth, latency, and determinism, including safety‑critical constraints where applicable;
+Drive the implementation of aforementioned topics, come up with technical proposals fitting to business goals.
+
++8 years of experience in embedded software engineering, with a strong focus on heterogeneous computing platforms;
+Strong proficiency in C++ and embedded systems programming, with experience in real‑time or safety‑critical environments;
+Expertise in OpenVX, OpenCL, and/or GPU compute frameworks (e.g., Vulkan), especially for computer vision and/or AI pipelines;
+Good understanding of AI chiplets, heterogeneous acceleration, and high‑speed interconnects (e.g., UCIe) and host‑side drivers;
+Knowledge of OpenVX glue‑code generators / AI glue frameworks and experience in extending such code generators is a strong plus;
+Understanding of safety- and security‑critical requirements (e.g., ISO 26262, AUTOSAR, or industrial safety standards) and how to monitor AI workloads in such environments;
+Good written and verbal communication skills, with the ability to document architecture, APIs, and integration guidelines;
+Nice to have:
+Experience with neural network model deployment on embedded targets, ideally with multiple SOCs and multiple accelerators / compute platforms.
+
+LikeABosch Benefits:
+Your work-life balance is valuable to us, so we offer you:
+25 Days of annual leave
+, because work-life balance is essential to us;
+Flexible working hours.
+Your
+health
+and
+well-being
+is important to us, so we have you covered:
+Medical subscription;
+Accident insurance;
+Sport activities and well-being initiatives.
+We believe in a
+Life-Long Learning
+approach, so you can take advantage of:
+Technical and soft skills trainings;
+Access to e-learning platforms;
+Local and Global career development programs;
+Opportunity to attend conferences;
+Bookster subscription.
+You will be part of a
+product company
+. You will contribute to developing end-to-end products that are delivered to Global OEMs.
+On top of these, we are offering:
+A monthly budget which can be used for several different services on an online benefit platform;
+Lunch discounts.
+Ready to work
+LikeABosch
+?
+We live by our values, have an open feedback culture and there is plenty of room for innovative ideas. All because a team is only as valuable as its members.
+Videos to Watch",https://jobs.smartrecruiters.com/BoschGroup/744000166586579-lead-embedded-software-engineer?oga=true,,Bosch Group,,Information Technology And Services,,,,,"About Bosch Engineering Center Cluj
+Since its establishment in 2013, Bosch Engineering Center Cluj plays an essential role in the current transformation of the mobility sector. Through its extensive expertise in software, hardware & mechanical engineering, reliability engineering, as well as sales planning, the center contributes to the development of innovative products and services based on artificial intelligence (AI) applied in the fields of
+automated driving, electric and connected mobility.
+Thanks to the diverse professional and personal development opportunities, flexible working conditions, modern offices and laboratories in Cluj-Napoca, Jucu, Bucharest and Sibiu, we are one of the most desired employers among engineers and IT professionals in Romania.
+Our promise to our colleagues is rock-solid: we grow together, we enjoy our work, and inspire each other. Join us and see the difference.
+Work LikeABosch",https://jobs.smartrecruiters.com/BoschGroup/744000166586579-lead-embedded-software-engineer,,,Lead Embedded Software Engineer,"We are looking for a
+Lead Embedded Software Engineer
+to contribute to AI‑enabled embedded systems around a multi‑vendor AI chiplet platform. In this role, you will bridge hardware, low‑level AI accelerators, and complex software stacks to enable sustainable, safety‑ and security‑aware AI pipelines in embedded automotive or industrial environments.
+Key responsibilities:
+Integrate selected AI accelerator toolchains into the internal tool environment, enabling end‑to‑end model development, optimization, and deployment;
+Extend and evolve AI Glue (OpenVX glue‑code generator) to automate mapping of AI graphs and kernels to heterogeneous chiplets and backends;
+Integrate and visualize AI pipeline behavior and performance via PRISM‑based or similar visualization tools;
+Develop and optimize OpenVX accelerator backends and kernels for the Bosch chiplet project, including computer vision pipelines and different AI workloads;
+Implement and tune OpenCL and Vulkan kernels for sensor and image processing pipelines (image acquisition and pre-processing) on GPU and hardware accelerators;
+Collaborate with hardware teams to define and refine chiplet‑specific APIs, memory models, and communication protocols (e.g., UCIe, host‑side drivers);
+Ensure sensor‑to‑AI data flows are optimized for bandwidth, latency, and determinism, including safety‑critical constraints where applicable;
+Drive the implementation of aforementioned topics, come up with technical proposals fitting to business goals.
+
++8 years of experience in embedded software engineering, with a strong focus on heterogeneous computing platforms;
+Strong proficiency in C++ and embedded systems programming, with experience in real‑time or safety‑critical environments;
+Expertise in OpenVX, OpenCL, and/or GPU compute frameworks (e.g., Vulkan), especially for computer vision and/or AI pipelines;
+Good understanding of AI chiplets, heterogeneous acceleration, and high‑speed interconnects (e.g., UCIe) and host‑side drivers;
+Knowledge of OpenVX glue‑code generators / AI glue frameworks and experience in extending such code generators is a strong plus;
+Understanding of safety- and security‑critical requirements (e.g., ISO 26262, AUTOSAR, or industrial safety standards) and how to monitor AI workloads in such environments;
+Good written and verbal communication skills, with the ability to document architecture, APIs, and integration guidelines;
+Nice to have:
+Experience with neural network model deployment on embedded targets, ideally with multiple SOCs and multiple accelerators / compute platforms.
+
+LikeABosch Benefits:
+Your work-life balance is valuable to us, so we offer you:
+25 Days of annual leave
+, because work-life balance is essential to us;
+Flexible working hours.
+Your
+health
+and
+well-being
+is important to us, so we have you covered:
+Medical subscription;
+Accident insurance;
+Sport activities and well-being initiatives.
+We believe in a
+Life-Long Learning
+approach, so you can take advantage of:
+Technical and soft skills trainings;
+Access to e-learning platforms;
+Local and Global career development programs;
+Opportunity to attend conferences;
+Bookster subscription.
+You will be part of a
+product company
+. You will contribute to developing end-to-end products that are delivered to Global OEMs.
+On top of these, we are offering:
+A monthly budget which can be used for several different services on an online benefit platform;
+Lunch discounts.
+Ready to work
+LikeABosch
+?
+We live by our values, have an open feedback culture and there is plenty of room for innovative ideas. All because a team is only as valuable as its members.
+Videos to Watch",employer_application_page,,"We are looking for a Lead Embedded Software Engineer to contribute to AI‑enabled embedded systems around a multi‑vendor AI chiplet platform. In this role, you will bridge hardware, low‑level AI accelerators, and…"
