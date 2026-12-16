@@ -1,288 +1,46 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
-Global Digital Learning Experience Designer,Full-time,"Core Competencies
-Customer focus
-Fosters innovation and creativity
-Analytical reasoning
-Collaborates effectively
-Influences internally and externally
-Attention to detail
-AI Mindset & Digital Innovation
-Skills & Knowledge
-Essential
-Strong instructional design experience in the creation of digital content
-Practical experience with generative AI and AI-assisted learning design, including effective prompting, evaluating outputs and selecting appropriate tools for each learning need.
-Understanding of responsible AI use, including data privacy, intellectual property, accessibility, bias and human quality assurance.
-Strong experience in the use of Adobe Creative Suite (Photoshop, Illustrator, After Effects)
-Skilled in authoring tools (Articulate 360, Elucidat, Evolve, Vyond)
-Strong Microsoft 365 skills
-Highly literate with solid experience of creative writing and storyboarding
-Strong visual design skills including layouts and templating
-Strong communication skills with internal and external clients
-Detail-oriented and consistent
-Knowledge of Learning Management Systems (LMS)
-Learner- and customer-focused
-Ability to organise workload in line with priorities and deadlines
-Strong project management skills
-Desirable
-Motion graphics skills with appropriate tools (such as Adobe After Effects)
-Film shooting experience (including direction, filming, sound and set-up)
-Ability to converse and write in foreign language(s)
-Experience collaborating with distributed international teams and adapting learning solutions for different cultural and language contexts.
-Ability to establish scalable global learning standards while managing localization, translation workflows and regional stakeholder expectations.
-Experience
-Essential
-Demonstrable portfolio of digital learning and instructional design work, including examples of learner-centered solutions.
-Evidence of strong creative writing skills
-Evidence of applying or evaluating AI-assisted workflows in digital content development, with documented quality checks and measurable outcomes.
-Strong knowledge of digital industry standards (SCORM, AICC, xAPI)
-The ability to work within a global team environment
-Desirable
-Experience of working in an internal or external training function
-Experience delivering or coordinating digital learning projects across multiple countries or regions, including collaboration with international stakeholders.
-Qualifications
-Essential
-Qualifications in instructional design – particularly for online delivery methods
-Degree educated or equivalent business experience
-Performance Indicators
-Accuracy of turning learning objectives into engaging digital content
-Producing clear and detailed storyboard and scripting documents
-Building professional, accurate learning solutions
-Delivery of high-quality learning projects to agreed timelines and budgets.
-Demonstrated responsible and effective use of AI tools to improve learning design efficiency, content quality and learner experience, supported by relevant project evidence.
-Evidence that AI-assisted content is reviewed for accuracy, accessibility, confidentiality, copyright and alignment with SGS requirements before release.
-Adoption and reuse of globally standardized learning assets, with documented localization and regional quality review.
-Delivery against agreed global and regional project milestones, stakeholder requirements and accessibility standards.",Mid-Senior Level,"București, București, Romania",Training,2026-12-15,,"Main Purpose of Role
-Design engaging, accessible and effective digital learning experiences using sound instructional design, learner-centered thinking and creative technologies. Proactively evaluate and responsibly use AI to improve learning quality, personalization and development efficiency while maintaining human oversight.
-Using design principles underpinned by strong learning theories you’ll create compelling digital learning experiences. Collaborating with Global Product Managers, Subject Matter Experts (SMEs), senior stakeholders and international offices to create digital experiences in multiple languages.
-Operate as a global digital learning design partner for SGS Academy, creating scalable, culturally relevant learning solutions for multiple regions, markets and languages while maintaining consistent global standards.
-Key Accountabilities
-Design end-to-end digital learning experiences, from needs analysis and learning objectives through storyboarding, development, testing and launch.
-Apply instructional design and experience design principles and your creativity
-Produce accessible, accurate and engaging digital assets aligned with SGS brand guidelines.
-Identify product requirements to deliver digital solutions
-Use the appropriate writing styles for the target audience
-Create compelling scripts for video and audio content
-Apply established learning design processes, accessibility standards and quality assurance practices.
-Maintain project documentation and course library
-Follow and contribute to the Global Training Team processes and procedures
-Deliver learning projects on time and to budget
-Collaborate with Global Product Managers, Subject Matter Experts, senior stakeholders and international offices
-Actively participate in project and client meetings and provide creative input for digital sales proposals as required
-Identify project risks early and recommend practical, constructive solutions.
-Complete course reviews to update/improve digital content and assets
-Apply an AI-first, human-led mindset: identify appropriate opportunities for generative AI and automation in storyboarding, content drafts, multimedia production, localization and learner support.
-Validate AI-assisted outputs for technical accuracy, learning effectiveness, accessibility, copyright, confidentiality, bias and compliance with SGS policies before publication.
-Test and document AI-enabled workflows, share effective practices with the global team, and track improvements in turnaround time, quality and learner experience.
-Work in a safe behaviour, maintaining health and safety of yourself, colleagues and clients
-Ensure full compliance with the Company’s Code of Integrity & Professional Conduct, and at all times adopt behaviour in accordance with SGS UK’s Equality & Diversity policy
-Lead and coordinate digital learning design across regions, partnering with country teams, global product owners and subject matter experts to align priorities and delivery plans.
-Develop reusable global templates, design standards and content components that can be efficiently localized for regional language, regulatory and learner needs.
-Coordinate localization, translation review and regional stakeholder sign-off to ensure global consistency and local relevance.
-Share best practices, AI-enabled workflows and design capabilities across the international learning community; support adoption and knowledge transfer.
-Current Challenges & Opportunities
-Consistent approach to digital delivery methodology globally
-All solutions are inline with the SGS brand guidelines
-Establish good working relationships with Global Product Managers, Subject Matter Experts, senior stakeholders and international offices to ensure accurate timely technical input of content.
-Effectively maintaining a growing digital library (including translations)
-Adopt AI tools consistently and responsibly across global learning projects while protecting confidential information and ensuring human review of all outputs.
-Balance global content standardization with local market requirements, accessibility, cultural relevance and language needs.
+Senior Fullstack (Java) Developer,Full-time,"Bachelor's/Master's degree in Business Informatics, Information Technology, Computer Science, Mathematics, or equivalent professional experience.
+5+ years of experience
+in web application development, including experience with technical design and architectural decisions.
+Strong experience with Java and/or Kotlin, Spring Framework / Spring Boot, Spring Data, and JPA / Hibernate.
+Solid knowledge of modern frontend frameworks such as Angular (TypeScript) or React.
+Strong knowledge of SQL and SQL extensions (e.g. PL/SQL or T-SQL); experience with NoSQL / NewSQL databases (e.g. MongoDB) is an advantage.
+Experience with Docker and/or Kubernetes.
+Intermediate English language skills; German is an advantage.
+Experience working with agile development methodologies.
+Strong logical thinking, systematic problem-solving skills, and the ability to make sound technical decisions.
+Excellent communication skills and the ability to collaborate effectively across teams.
+High motivation, flexibility, and a goal-oriented mindset.
+Proactive attitude, initiative, and a can-do mentality, with the ability to take ownership of complex technical challenges.
+Experience with operating and maintaining applications in production environments is a strong advantage.",Mid-Senior Level,"Timișoara, TM, Romania",Business Development,2026-12-16,,"We are looking for an experienced
+Senior Fullstack Developer
+to join our team and take a leading role in developing innovative internal digital solutions.
+You will design and develop scalable, high-performance web applications that drive automation and support our long-term digitalization strategy. Beyond hands-on development, you will shape technical architecture, mentor developers, and drive the adoption of emerging technologies, including agentic AI.
+Your tasks:
+Lead the design and development of modern, scalable, secure, and high-performance web applications as a fullstack expert;
+Develop and design internal digital solutions that drive automation and directly support our long-term digitalization strategy, including advanced use cases involving agentic AI and intelligent automation;
+Design and implement backend solutions using Java (Spring Boot) and frontend applications using React, Angular, or similar modern frameworks;
+Take ownership of technical design and architectural decisions across backend and frontend, balancing performance, maintainability, scalability, and user experience;
+Ensure seamless deployment and reliable operations in containerized environments (Docker, Kubernetes) on cloud platforms (e.g. Azure);
+Take initiative in adopting and integrating AI-enhanced development tools, from code copilots and automated testing to advanced automation frameworks, to increase productivity and innovation;
+Mentor medior and junior developers, provide code reviews, and help define development standards and best practices;
+Collaborate with stakeholders and development teams to translate business requirements into sustainable technical solutions;
+(Optional) Contribute your UX knowledge to help design intuitive and efficient user interfaces.
 
-Core Competencies
-Customer focus
-Fosters innovation and creativity
-Analytical reasoning
-Collaborates effectively
-Influences internally and externally
-Attention to detail
-AI Mindset & Digital Innovation
-Skills & Knowledge
-Essential
-Strong instructional design experience in the creation of digital content
-Practical experience with generative AI and AI-assisted learning design, including effective prompting, evaluating outputs and selecting appropriate tools for each learning need.
-Understanding of responsible AI use, including data privacy, intellectual property, accessibility, bias and human quality assurance.
-Strong experience in the use of Adobe Creative Suite (Photoshop, Illustrator, After Effects)
-Skilled in authoring tools (Articulate 360, Elucidat, Evolve, Vyond)
-Strong Microsoft 365 skills
-Highly literate with solid experience of creative writing and storyboarding
-Strong visual design skills including layouts and templating
-Strong communication skills with internal and external clients
-Detail-oriented and consistent
-Knowledge of Learning Management Systems (LMS)
-Learner- and customer-focused
-Ability to organise workload in line with priorities and deadlines
-Strong project management skills
-Desirable
-Motion graphics skills with appropriate tools (such as Adobe After Effects)
-Film shooting experience (including direction, filming, sound and set-up)
-Ability to converse and write in foreign language(s)
-Experience collaborating with distributed international teams and adapting learning solutions for different cultural and language contexts.
-Ability to establish scalable global learning standards while managing localization, translation workflows and regional stakeholder expectations.
-Experience
-Essential
-Demonstrable portfolio of digital learning and instructional design work, including examples of learner-centered solutions.
-Evidence of strong creative writing skills
-Evidence of applying or evaluating AI-assisted workflows in digital content development, with documented quality checks and measurable outcomes.
-Strong knowledge of digital industry standards (SCORM, AICC, xAPI)
-The ability to work within a global team environment
-Desirable
-Experience of working in an internal or external training function
-Experience delivering or coordinating digital learning projects across multiple countries or regions, including collaboration with international stakeholders.
-Qualifications
-Essential
-Qualifications in instructional design – particularly for online delivery methods
-Degree educated or equivalent business experience
-Performance Indicators
-Accuracy of turning learning objectives into engaging digital content
-Producing clear and detailed storyboard and scripting documents
-Building professional, accurate learning solutions
-Delivery of high-quality learning projects to agreed timelines and budgets.
-Demonstrated responsible and effective use of AI tools to improve learning design efficiency, content quality and learner experience, supported by relevant project evidence.
-Evidence that AI-assisted content is reviewed for accuracy, accessibility, confidentiality, copyright and alignment with SGS requirements before release.
-Adoption and reuse of globally standardized learning assets, with documented localization and regional quality review.
-Delivery against agreed global and regional project milestones, stakeholder requirements and accessibility standards.
-
-Why SGS?
-Join a globally recognized and stable company, a leader in the Testing, Inspection, and Certification (TIC) industry.
-Enjoy a flexible schedule and work model.
-Access SGS University and Campus for continuous learning options.
-Thrive in a multinational environment, collaborating with colleagues from multiple continents.
-Benefit from our comprehensive benefits platform.
-Join Us:
-At SGS, we are dedicated to fostering an open, friendly, and supportive culture that thrives on teamwork. We value diversity and provide endless opportunities to learn, grow your expertise, and fulfill your potential.
-Please share your CV in English. The role is fully remote. People from other countries can apply as well.",https://jobs.smartrecruiters.com/SGS/744000167233554-global-digital-learning-experience-designer-?oga=true,,SGS,,Professional Training,,,,,"We are SGS – the world's leading testing, inspection and certification company. We are recognized as the global benchmark for sustainability, quality and integrity. Our 99,600 employees operate a network of 2,600 offices and laboratories, working together to enable a better, safer and more interconnected world.
-At SGS, we have an open corporate and international culture. We offer a dynamic work environment in a leading global company. Our high professional standards and our sustainability approach guarantee you a future-oriented work environment. We invest in our employees for the long term and are committed to supporting your development within the company. Our business principles include: Integrity, Health, Safety & Environment, Quality & Professionalism, Respect, Sustainability, and Leadership.
-Please share your CV in English.",https://jobs.smartrecruiters.com/SGS/744000167233554-global-digital-learning-experience-designer-,,
-Logistics Planner,Full-time,"Bachelor's degree in Economic/ Business Administration/Logistics and Transportation/Industrial Engineering field;
-Foreign language skills: English (advanced), German is an advantage;
-Rational decision-making;
-Negotiating and influencing skills;
-Analytical working style;
-The ability to work effectively within a team or independently;
-Accountability, initiative, integrity and maturity;
-PC knowledge: Microsoft Office.",Mid-Senior Level,"Blaj, Alba, Romania",Supply Chain,2026-12-15,,"Responsible for the analyze and confirmation of customers/suppliers daily orders, in SAP program;
-Creates weekly, monthly and yearly production plan for part numbers;
-Responsible for assuring raw material stocks;
-Acts as an interface for customers and suppliers;
-Active contribution and responsibility for achieving department Key Performance Indicators.
-
-Bachelor's degree in Economic/ Business Administration/Logistics and Transportation/Industrial Engineering field;
-Foreign language skills: English (advanced), German is an advantage;
-Rational decision-making;
-Negotiating and influencing skills;
-Analytical working style;
-The ability to work effectively within a team or independently;
-Accountability, initiative, integrity and maturity;
-PC knowledge: Microsoft Office.
-
-LikeABosch Benefits:
-Meal Vouchers
-– Benefit of meal vouchers to support your daily expenses.
-25 Days of Annual Leave
-– Enjoy an extended holiday package to maintain a healthy work-life balance.
-Flexible Work Schedule within Romania
-– Balance your working time according to business and personal needs.
-Relocation Bonus
-– We offer one-time bonus allocated for relocation expenses.
-Inspiring Working Conditions –
-We are committed to provide our employees a positive and fulfilling work experience.
-Company performance bonus
-- Your contribution to our success is rewarded with a company performance bonus.
-Various bonuses - Spring Bonus, Summer Bonus and Christmas Bonus
-to enjoy additional financial rewards during these key moments of the year.
-Loyalty bonus
-- Your dedication and commitment to Bosch are acknowledged through our loyalty rewards.
-Seniority bonus
-– Monthly recognition of your Bosch experience, and as your seniority grows, so do your benefits.
-Childbirth Support –
-We celebrate your new family member with financial support for this special moment.
-Referral Bonus
-– Recommend a friend to join Bosch, and if they are hired, you receive a bonus as a thank you.
-Language Courses
-– A new language is the key to a new world and opens doors . We offer in-company courses to help you grow.
-Medical Services
-– Your health comes first. Benefit from free medical consultations and check-ups, including services at our factory premises.
-Sports & Recreational Activities
-– Being active fosters great performance therefore we offer discounts for various sports activities.
-Bosch projects that take you out of your comfort zone
-- We work on projects from start to finish and we take full responsibility for our products.
-Various internal development programs
-– From specialist to project management and leaders we continuously develop.
-Trainings & Certifications –
-Grow professionally with access to national and international technical and soft skills training.
-Diversity and multicultural mindset
-- Work in a multicultural environment with over 10 nationalities represented, fostering an inclusive and global mindset.",https://jobs.smartrecruiters.com/BoschGroup/744000167211354-logistics-planner?oga=true,,Bosch Group,,Automotive,,,,,"Discover Bosch in Blaj
-Bosch, a true force for innovation and excellence, stands out as a giant of turning vision into reality. The Bosch location in Blaj has been operating since 2007, being the first production unit opened by the Bosch Group in Romania. The road to excellence was initiated in Blaj in the industrial technology sector, later consolidating in the production of sensors and electronic components for the automotive sector.
-Starting in 2025, the Bosch operations in Blaj are structured under two distinct legal entities:
-Bosch Automotive SRL
-and
-Bosch Rexroth SRL
-, each specializing in different technological domains.
-Since 2007 Bosch Rexroth SRL specializes in
-industrial technology
-, focusing on linear motion systems and hydraulic components. The Rexroth entity in Blaj also operates a
-sales division
-, providing customized solutions and expert support to industrial customers. The ongoing investment in development and performance reinforces Bosch Rexroth’s role as a vital partner in the global industrial sector.
-Bosch Automotive SRL focuses on the production of
-sensors and transmission control components
-for the automotive industry, reinforcing Bosch’s commitment to smart, diversified, and sustainable powertrain solutions. The Blaj plant, active in the automotive sector since 2013, plays a vital role in developing cutting-edge technologies that support the mobility of the future. Through continuous investment in innovation and quality, Bosch Automotive in Blaj strengthens its position as a key supplier in the global automotive market.
-With a strong focus on innovation, efficiency, and sustainability, Bosch in Blaj continues to grow, offering employees professional development opportunities and fostering a collaborative and inspiring work environment. Whether in
-automotive technology
-or
-industrial technology and automation
-, Bosch in Blaj remains a pillar of excellence, shaping the future of mobility and industry.
-WorkLikeABosch
-!",https://jobs.smartrecruiters.com/BoschGroup/744000167211354-logistics-planner,,
-SAP MDM Project Lead,Full-time,"University Degree in Business Administration, ideally from Sales, Marketing, Logistics or Information Technology
-Strong functional knowledge of SAP Material Master and Master Data Management, backed by practical project experience.
-Solid experience with S/4HANA material master processes and their integration into related business processes.
-Good understanding of end-to-end material creation and maintenance, including roles, controls and workflow needs.
-Ability to structure business needs and translate them into clear functional and technical requirements.
-Experience in data migration, including mapping, preparation, cleansing, validation, mock migrations and cutover support.
-Experience in testing and UAT, covering test preparation, execution and defect handling, as well as coordination with key users and user departments.
-Proven experience leading complex SAP workstreams or rollout projects with multiple teams and dependencies.
-Ability to connect business process requirements with solution design and implementation.
-Several years of experience in SAP implementation, conversion or rollout projects, ideally in manufacturing or a comparable industrial environment (preferred).
-Experience leading an MDM, data or business-process workstream in an international S/4 program (preferred).
-Experience with data governance, workflow-based master data processes and organizational change (an advantage).
-Confident communication and stakeholder management across business, IT, central functions and local organizations, at all management levels.
-Strong organizational and time management skills, with the ability to manage multiple priorities in complex environments.
-Excellent verbal and written communication skills.
-Ability to work both independently and collaboratively in cross-functional, multicultural and distributed teams.
-Willingness to work in an international environment and to travel as required.
-Fluent business English; additional languages are welcome.",Mid-Senior Level,"Timișoara, TM, Romania",Consulting,2026-12-15,,"Lead the MDM rollout workstream: manage scope, milestones, resources, dependencies, risks and decisions.
-Drive discovery and requirements clarification with business stakeholders, Process Owners, Data Owners and user departments.
-Translate business needs into clear MDM requirements for the solution and implementation teams.
-Assess material creation and maintenance processes, identify gaps and support alignment with PT standards.
-Coordinate stakeholders independently across business, IT, migration, testing, central teams and local rollout organizations.
-Provide transparent reporting on progress, risks, open points, dependencies and decisions needed.
-Support deployment and stabilization: readiness checks, cutover coordination, handover to operations and support.
-Coordinate the Material Master migration scope, source systems, material objects and responsibilities.
-Support mapping, transformation rules, data preparation, cleansing, enrichment and validation.
-Coordinate mock migrations, issue resolution, cutover preparation and final migration activities.
-Ensure migrated data is complete, consistent and fit for business processes.
-Define the MDM test scope and align it with the overall S/4 rollout test plan.
-Coordinate test scenarios and test cases for material creation, maintenance, migration and connected processes.
-Support SIT and UAT with key users and user departments.
-Track defects, clarify ownership, coordinate corrections and retesting, and support the go-live readiness assessment.
-
-University Degree in Business Administration, ideally from Sales, Marketing, Logistics or Information Technology
-Strong functional knowledge of SAP Material Master and Master Data Management, backed by practical project experience.
-Solid experience with S/4HANA material master processes and their integration into related business processes.
-Good understanding of end-to-end material creation and maintenance, including roles, controls and workflow needs.
-Ability to structure business needs and translate them into clear functional and technical requirements.
-Experience in data migration, including mapping, preparation, cleansing, validation, mock migrations and cutover support.
-Experience in testing and UAT, covering test preparation, execution and defect handling, as well as coordination with key users and user departments.
-Proven experience leading complex SAP workstreams or rollout projects with multiple teams and dependencies.
-Ability to connect business process requirements with solution design and implementation.
-Several years of experience in SAP implementation, conversion or rollout projects, ideally in manufacturing or a comparable industrial environment (preferred).
-Experience leading an MDM, data or business-process workstream in an international S/4 program (preferred).
-Experience with data governance, workflow-based master data processes and organizational change (an advantage).
-Confident communication and stakeholder management across business, IT, central functions and local organizations, at all management levels.
-Strong organizational and time management skills, with the ability to manage multiple priorities in complex environments.
-Excellent verbal and written communication skills.
-Ability to work both independently and collaboratively in cross-functional, multicultural and distributed teams.
-Willingness to work in an international environment and to travel as required.
-Fluent business English; additional languages are welcome.
+Bachelor's/Master's degree in Business Informatics, Information Technology, Computer Science, Mathematics, or equivalent professional experience.
+5+ years of experience
+in web application development, including experience with technical design and architectural decisions.
+Strong experience with Java and/or Kotlin, Spring Framework / Spring Boot, Spring Data, and JPA / Hibernate.
+Solid knowledge of modern frontend frameworks such as Angular (TypeScript) or React.
+Strong knowledge of SQL and SQL extensions (e.g. PL/SQL or T-SQL); experience with NoSQL / NewSQL databases (e.g. MongoDB) is an advantage.
+Experience with Docker and/or Kubernetes.
+Intermediate English language skills; German is an advantage.
+Experience working with agile development methodologies.
+Strong logical thinking, systematic problem-solving skills, and the ability to make sound technical decisions.
+Excellent communication skills and the ability to collaborate effectively across teams.
+High motivation, flexibility, and a goal-oriented mindset.
+Proactive attitude, initiative, and a can-do mentality, with the ability to take ownership of complex technical challenges.
+Experience with operating and maintaining applications in production environments is a strong advantage.
 
 LikeABosch Benefits:
 Financial benefits:
@@ -290,8 +48,8 @@ Flexible benefits system
 – In addition to your salary, we provide 2700 RON/year through your benefits account, allowing reimbursements based on your preferences;
 Meal tickets -
 A balanced diet includes at least one hot meal per day, therefore we offer you meal tickets with a value of 40 Ron;
-Company Performance Related Pay
-- Your contribution to Bosch is valuable. Celebrate a successful year with the company performance related pay.
+The company performance related pay –
+It is an annual bonus based on the performance of the location, division and overall company;
 Celebrate together
 - We Like to give presents to our Loved ones, therefore we offer you 300 Ron for Christmas and Easter. Your minor children will enjoy this benefit too, as they will also receive 300 Ron;
 Loyalty bonus
@@ -342,134 +100,9 @@ Team-buildings
 International Assignments
 - You can work on international projects with and in other Bosch Locations, as we have offices in more than 60 countries worldwide;
 Diversity and multicultural mindset -
-More than 10 different nations are represented and several Languages are spoken by our colleagues. Diversity Day is a special day dedicated to sharing our diverse cultural experiences.",https://jobs.smartrecruiters.com/BoschGroup/744000167101399-sap-mdm-project-lead-?oga=true,,Bosch Group,,Information Technology And Services,,,,,"About Bosch Service Solutions in Timișoara
-Bosch Service Solutions is a leading service provider of enterprise and IT solutions. It designs and provides
-best-in-class services
-, including
-software-based solutions, consulting and management, AI, automation and customer experience
-. We’re on a mission to exceed customer expectations and continually elevate industry standards. Our colleagues contribute to this mission through their commitment, in an environment where diversity is valued and where everyone can bring their own contribution.
+More than 10 different nations are represented and several Languages are spoken by our colleagues. Diversity Day is a special day dedicated to sharing our diverse cultural experiences.",https://jobs.smartrecruiters.com/BoschGroup/744000167451479-senior-fullstack-java-developer?oga=true,,Bosch Group,,Financial Services,,,,,"About
+Bosch Global Business Services
+in Timișoara
+Bosch Global Business Services has consolidated in Timișoara one of its largest global service centers delivering best-in-class services across all seven process lines, including accounting, finance, auditing, controlling, purchasing, logistics and HR. We’re on a mission to exceed customer expectations and continually elevate industry standards. Our colleagues contribute to this mission through their commitment in an environment where diversity is valued and where everyone can bring their own contribution.
 Our promise to our colleagues is rock-solid: we grow together, we enjoy our work, and inspire each other. Join us and see the difference.
-Work LikeABosch",https://jobs.smartrecruiters.com/BoschGroup/744000167101399-sap-mdm-project-lead-,,
-SAP MDM Business Partner Consultant,Full-time,"University Degree in Business Administration, ideally from Sales, Marketing, Logistics or Information Technology
-Strong functional knowledge of SAP S/4HANA Business Partner (BP) management, including the BP data model, BP roles, groupings, number ranges and the integration with customer and vendor master data (CVI).
-Solid understanding of sales-related partner data, such as sales areas, sales segments and clusters, partner functions, terms of payment and Incoterms, and of how these attributes are used in downstream sales, finance and logistics processes.
-Good understanding of end-to-end Business Partner creation and maintenance processes, including roles, approvals, controls and workflow needs, with a focus on internal Business Partners.
-Experience in scoping and requirements engineering: ability to analyze business needs, work with process owners to define required BP set-ups, and translate them into clear requirements and solutions.
-Experience in data migration, including mapping logics, transformation rules, data preparation, cleansing, validation and cooperation with a migration team (e.g. through migration tickets and mock migrations).
-Knowledge of master data governance and data quality management, including data standards, ownership models, monitoring and reporting of data quality, and ticket-based approval and correction processes.
-Ability to perform AS-IS analyses of master data attributes and derive harmonized, globally applicable standards in cooperation with domain owners such as Finance, Logistics, Sales and Marketing.
-Experience working within a global or central governance framework, escalating new requirements and aligning local needs with global standards.
-Experience in developing and delivering training concepts and materials for different stakeholder groups, using modern methods and tools, including AI-based technology.
-Proficiency with knowledge management and documentation tools for publishing standards, reports and training content.
-Experience in SAP implementation, conversion or rollout projects, ideally in a manufacturing or comparable industrial environment (preferred).
-Experience in a global Partner or Business Partner master data organization (an advantage).
-Confident communication and stakeholder management across business, IT, central functions and local organizations, at all management levels.
-Strong organizational and time management skills, with the ability to manage multiple priorities in complex environments.
-Excellent verbal and written communication skills.
-Ability to work both independently and collaboratively in cross-functional, multicultural and distributed teams.
-Willingness to work in an international environment and to travel as required.
-Fluent business English; additional languages are welcome.",Mid-Senior Level,"Timișoara, TM, Romania",Consulting,2026-12-15,,"Work with the local organization to define which Business Partners are needed in each phase of the project.
-Consult process owners on the Business Partner set-ups required for their S/4 processes, with a main focus on internal Business Partners.
-Address to the central Bosch governance any additional stakeholder requirements identified during scoping, and provide solutions to process owners.
-Define the required mapping logics, mainly for sales segment-related attributes.
-Place migration tickets for a defined scope with the migration team.
-Work with the migration team to ensure a successful and efficient migration.
-Develop Business Partner training concepts for different stakeholders together with the stakeholders' training team.
-Develop, hold and document trainings on Business Partner Management topics for the relevant stakeholders, using different methodologies such as producer, knowledge management and documentation tools, and AI-based technology.
-Develop the structure of BP data management processes to ensure and increase the data quality of the most important globally relevant partner master data attributes.
-Act as the point of contact for all stakeholders on behalf of the global Partner Master Data Organization.
-Monitor globally to ensure the global standard is followed in usage.
-Collaborate closely with Domain Owners to improve BP standards (e.g. Finance for standardization of terms of payment, Logistics for Incoterms) and to set up needed standards (e.g. Sales Business Models / sales clusters with Sales, Marketing and Reporting).
-Perform an AS-IS analysis of further attributes to derive standards.
-Consult business stakeholders and Process Owners from different departments from a Business Partner perspective.
-Publish reports in knowledge management and documentation tools to give the regions input for self-analysis.
-Document and develop existing standards in knowledge management and documentation tools.
-Approve and execute tickets to ensure master data quality.
-
-University Degree in Business Administration, ideally from Sales, Marketing, Logistics or Information Technology
-Strong functional knowledge of SAP S/4HANA Business Partner (BP) management, including the BP data model, BP roles, groupings, number ranges and the integration with customer and vendor master data (CVI).
-Solid understanding of sales-related partner data, such as sales areas, sales segments and clusters, partner functions, terms of payment and Incoterms, and of how these attributes are used in downstream sales, finance and logistics processes.
-Good understanding of end-to-end Business Partner creation and maintenance processes, including roles, approvals, controls and workflow needs, with a focus on internal Business Partners.
-Experience in scoping and requirements engineering: ability to analyze business needs, work with process owners to define required BP set-ups, and translate them into clear requirements and solutions.
-Experience in data migration, including mapping logics, transformation rules, data preparation, cleansing, validation and cooperation with a migration team (e.g. through migration tickets and mock migrations).
-Knowledge of master data governance and data quality management, including data standards, ownership models, monitoring and reporting of data quality, and ticket-based approval and correction processes.
-Ability to perform AS-IS analyses of master data attributes and derive harmonized, globally applicable standards in cooperation with domain owners such as Finance, Logistics, Sales and Marketing.
-Experience working within a global or central governance framework, escalating new requirements and aligning local needs with global standards.
-Experience in developing and delivering training concepts and materials for different stakeholder groups, using modern methods and tools, including AI-based technology.
-Proficiency with knowledge management and documentation tools for publishing standards, reports and training content.
-Experience in SAP implementation, conversion or rollout projects, ideally in a manufacturing or comparable industrial environment (preferred).
-Experience in a global Partner or Business Partner master data organization (an advantage).
-Confident communication and stakeholder management across business, IT, central functions and local organizations, at all management levels.
-Strong organizational and time management skills, with the ability to manage multiple priorities in complex environments.
-Excellent verbal and written communication skills.
-Ability to work both independently and collaboratively in cross-functional, multicultural and distributed teams.
-Willingness to work in an international environment and to travel as required.
-Fluent business English; additional languages are welcome.
-
-LikeABosch Benefits:
-Financial benefits:
-Flexible benefits system
-– In addition to your salary, we provide 2700 RON/year through your benefits account, allowing reimbursements based on your preferences;
-Meal tickets -
-A balanced diet includes at least one hot meal per day, therefore we offer you meal tickets with a value of 40 Ron;
-Company Performance Related Pay
-- Your contribution to Bosch is valuable. Celebrate a successful year with the company performance related pay.
-Celebrate together
-- We Like to give presents to our Loved ones, therefore we offer you 300 Ron for Christmas and Easter. Your minor children will enjoy this benefit too, as they will also receive 300 Ron;
-Loyalty bonus
-: We value your commitment and at 5 years you will receive 750 RON, at 10 years 1500 RON, and for every additional 5 years brings another 1500 RON. It’s our way of saying thank you for being part of our journey.
-Language courses
-- A new language is key to a new world, so we invite you to learn languages in your free time and get a discount of up to 1200 RON/year (e.g.: two modules of 600 RON each). Please note that the discount is based on the certification that you have passed the specific module.
-Referral bonuses -
-We build our teams on trust, so we encourage you to refer new candidates to us through our program: Recommend Bosch. For certain positions, we will honor you with an attractive bonus;
-Relocation package
-- If you’re being recruited from more than 50 km away, we provide a standard relocation package of 2500 RON (conditions apply). This is a one-time fee, paid together with your first salary.
-Life events celebration
-- Your family is growing while working at Bosch? We congratulate your newborn with a 5000 RON bonus;
-Unforeseen situations
-- In case of unfortunate events, we support you by offering you free days and financial support (handled on a case-by-case basis);
-Discounts to our partners -
-We have a strong network in our community so we can offer you discounts to various businesses such as ISHO, Vodafone, and others.
-Work-Life Balance:
-Smart Work
-– Our work contracts include home office days as a standard benefit. Talk to your leader for more information.
-Flex-time possibility
-- We care about your schedule, therefore we try to offer you flexible working hours, according to personal and business needs. Please discuss this with your leader.
-Growing number of vacation days
-- Work-life balance is essential for us, therefore we offer you 1 more day of vacation for every 2 years you spend in Bosch. We start with 25 days.
-Internal communities
-- You are welcome to become an active member of our internal communities: Trainers Community, Wellbeing Community, Quality Ambassadors, Project Management Ambassadors, IT Community, and many others;
-Work from abroad
-: Do you want to work a few days from abroad? Our Smart Work concept allows you to work from outside Romania for
-up to 30 days per year.
-Conditions apply. Please contact HR for support.
-Health and sport:
-Medical subscription
-- We know how important health is, so you get a medical subscription through the Regina Maria network, paid by the company—extended package of medical tests, free or reduced ultrasounds, and consultations.
-Sports benefits
-- Being active helps you in your personal and professional Life, so we encourage you to stay in shape by using the 7Card discount for Smartfit Studio; See also: flexible benefits;
-Psychological counseling
--Through the medical subscription, you can benefit from several free psychological counseling sessions at
-Clinicile Oana Nicolau
-and at a discounted price afterward.
-Development:
-Bookster-
-the road to self-improvement is paved by books. Borrow the books that interest you and your family through the Library that comes to your office (and your home).
-Training and certifications
--We believe in a Life-Long Learning approach, so we invite you to take part in technical and soft skills training delivered by our internal training team and through other methods.
-Professional Development
-- Great opportunities to develop yourself within the company. Choose between different career paths: expert, project manager, or associates manager. Whether an upward or lateral move – we’ll be by your side.
-Team-buildings
-- We organize yearly team-building activities for your department, so you get to know each other and build trust among your peers;
-International Assignments
-- You can work on international projects with and in other Bosch Locations, as we have offices in more than 60 countries worldwide;
-Diversity and multicultural mindset -
-More than 10 different nations are represented and several Languages are spoken by our colleagues. Diversity Day is a special day dedicated to sharing our diverse cultural experiences.",https://jobs.smartrecruiters.com/BoschGroup/744000167099776-sap-mdm-business-partner-consultant-?oga=true,,Bosch Group,,Information Technology And Services,,,,,"About Bosch Service Solutions in Timișoara
-Bosch Service Solutions is a leading service provider of enterprise and IT solutions. It designs and provides
-best-in-class services
-, including
-software-based solutions, consulting and management, AI, automation and customer experience
-. We’re on a mission to exceed customer expectations and continually elevate industry standards. Our colleagues contribute to this mission through their commitment, in an environment where diversity is valued and where everyone can bring their own contribution.
-Our promise to our colleagues is rock-solid: we grow together, we enjoy our work, and inspire each other. Join us and see the difference.
-Work LikeABosch",https://jobs.smartrecruiters.com/BoschGroup/744000167099776-sap-mdm-business-partner-consultant-,,
-Bid Manager (f/m/d),Full-time,,3 - 5 Years,Bucureşti,Customer Service,2026-12-15,2027-03-16,"Introducing Thinkproject Platform Pioneering a new era and offering a cohesive alternative to the fragmented landscape of construction software, Thinkproject seamlessly integrates the most extensive portfolio of mature solutions with an innovative platform, providing unparalleled features, integrations, user experiences, and synergies. By combining information management expertise and in-depth knowledge of the building, infrastructure, and energy industries, Thinkproject empowers customers to efficiently deliver, operate, regenerate, and dispose of their built assets across their entire lifecycle through a Connected Data Ecosystem. What your day will look like We are looking for an experienced, hands-on Bid Manager to take full ownership of complex, high-value tenders and RFPs across our international markets. This role requires a high level of autonomy, strong commercial acumen, and the ability to independently manage the entire tender lifecycle, from bid qualification and strategy through proposal development, submission, and follow-up. The successful candidate will work closely with international Sales, Pre-Sales, Product, Legal, Finance, and executive leadership teams to deliver compelling, competitive, and high-quality proposals. We are looking for someone who combines strategic thinking with hands-on execution, confidently engages with C-level stakeholders, and drives accountability across multiple teams. Key Responsibilities End-to-End Bid Management Take full ownership of complex, large-scale, and multi-country tenders from qualification to final submission Coordinate bid/no-bid recommendations and approval records. Sales retains commercial ownership; designated decision-makers approve participation, exceptions and commitments Personally lead proposal development, drafting, reviewing, and finalizing tender responses Manage multiple concurrent tenders, ensuring deadlines, compliance requirements, and quality standards are met Identify commercial, contractual, and operational risks, escalating where necessary Coordinate customer clarifications, presentations, negotiations, and post-submission activities. Coordinate a structured handover to Delivery and Support following award, covering agreed scope, assumptions, commitments, risks, outstanding actions and customer success criteria Stakeholder & Cross-Functional Management Act as the central point of contact for tender activities across international teams Engage and influence senior leadership and C-level executives on bid strategy, positioning, and key decisions Coordinate contributions from Sales, Pre-Sales, Product, Legal, Finance, and external partners. Involve Delivery and Support early to validate implementation assumptions, migration dependencies, capacity, service commitments and operational readiness Challenge inputs constructively, drive accountability, and ensure timely delivery from all contributors Build strong working relationships across different countries, functions, and levels of seniority Tender Tools & Process Excellence Actively manage tender workflows, content libraries, and submissions using Responsive or similar RFP management platforms Maintain and improve reusable proposal content in collaboration with subject matter experts Leverage automation and AI-enabled tools to improve efficiency, response quality, and consistency Establish clear tender governance, templates, approval processes, and quality standards Track tender performance, analyze win/loss outcomes, and implement continuous improvements What you need to fulfill the role Required 5+ years of relevant experience in Bid Management, Proposal Management, or Tender Management, including ownership of complex, high-value tenders Proven track record of independently managing large-scale, international, and multi-stakeholder bids Strong hands-on experience drafting and delivering complex commercial and technical proposals Excellent project management skills, with the ability to manage multiple deadlines and competing priorities Strong commercial acumen and understanding of enterprise sales cycles, procurement, and contractual requirements Experience with RFP management tools such as Responsive or equivalent platforms Ability to confidently engage, challenge, and influence senior leadership and C-level stakeholders Excellent written and verbal communication skills in English Strong attention to detail, problem-solving skills, and ability to work autonomously Preferred Experience in B 2 B enterprise software, Saa S, or construction technology Experience with international and public-sector tenders Additional European languages, particularly French, German, or Spanish Familiarity with AI-driven tender automation and proposal management tools Experience establishing or optimizing tender management processes Ideal Candidate We are looking for an experienced, commercially minded professional who is equally comfortable defining bid strategy, engaging with executives, and personally developing tender responses. The ideal candidate is proactive, structured, detail-oriented, and confident in navigating complex international environments. They take ownership, work independently, and know how to bring stakeholders together to deliver results. This is a hands-on role requiring significant experience and autonomy, rather than a purely strategic or coordination position. The successful candidate must be willing and able to manage the details while maintaining a clear view of broader commercial objectives. What we offer Lunch 'n' Learn Sessions I Women's Network I LGBTQIA+ Network I Coffee Chat Roulette I Free English Lessons I Thinkproject Academy I Social Events I Volunteering Activities I Open Forum with Leadership Team (Tp Café) I Hybrid working I Unlimited learning We are a passionate bunch here. To join Thinkproject is to shape what our company becomes. We take feedback from our staff very seriously and give them the tools they need to help us create our fantastic culture of mutual respect. We believe that investing in our staff is crucial to the success of our business. Your Contact Please submit your application, including salary expectations and potential date of entry, by submitting the form on the next page. Working at thinkproject. com -think career. think ahead.",,https://de.linkedin.com/company/thinkproject-group,Thinkproject,https://twa.thinkproject.com/wp-content/uploads-webpc/uploads/2024/04/LOGO-HEATHROW-BOARDER-465x262.png.avif?v=default,Education,,,http://www.thinkproject.com,"2027, the latest","Die Kombination von Expertise im Bereich Informationsmanagement und detaillierten Kenntnissen der Gebäude-, Infrastruktur- und Energiebranche ermöglicht Thinkproject seinen Kunden die effiziente Bereitstellung, den Betrieb, die Erneuerung und Entsorgung ihrer Gebäude über den gesamten Lebenszyklus hinweg durch ein Connected Data Ecosystem.",https://ro.linkedin.com/jobs/view/bid-manager-f-m-d-at-thinkproject-4491947974,2027-03-16,
+Work LikeABosch",https://jobs.smartrecruiters.com/BoschGroup/744000167451479-senior-fullstack-java-developer,,
